@@ -1,0 +1,20 @@
+[
+  {
+    "type": "text",
+    "id": "title",
+    "label": "Title",
+    "default": ""
+  },
+  {
+    "type": "textarea",
+    "id": "description",
+    "label": "Description",
+    "default": ""
+  },
+  {
+    "type": "color",
+    "id": "accent_color",
+    "label": "Accent Color",
+    "default": "#000000"
+  }
+]

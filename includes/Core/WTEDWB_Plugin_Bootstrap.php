@@ -23,6 +23,7 @@ class WTEDWB_Plugin_Bootstrap {
 
     private function load_dependencies() {
         require_once WTEDWB_PLUGIN_PATH . 'includes/Data/WTEDWB_Widget_Definition_CPT.php';
+        require_once WTEDWB_PLUGIN_PATH . 'includes/Data/WTEDWB_Widget_Meta.php';
     }
 
     private function maybe_show_elementor_notice() {
